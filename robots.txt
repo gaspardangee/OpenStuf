@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://jogo.gaspardange.com
+Sitemap: https://jogo.gaspardange.com/sitemap.xml
