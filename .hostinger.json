@@ -1,0 +1,7 @@
+{
+  "domain": "jogo.gaspardange.com",
+  "type": "static",
+  "buildCommand": "pnpm build",
+  "outputDir": "out",
+  "deployBranch": "hostinger"
+}
